@@ -69,6 +69,10 @@ The Power BI dashboard provides an interactive view of:
 - Monthly sales trends
 - Product profitability
 
+## Power BI Dashboard
+
+![Power BI Dashboard](PowerBI/PowerBI Dashboard.png)
+
 ## Project Structure
 
 - Excel/ – Excel analysis and dashboard.
